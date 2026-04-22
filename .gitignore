@@ -1,0 +1,2 @@
+skills/*/config/*
+!skills/*/config/.gitkeep
