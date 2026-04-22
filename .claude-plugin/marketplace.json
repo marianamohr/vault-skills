@@ -1,0 +1,15 @@
+{
+  "name": "vault-skills",
+  "owner": {
+    "name": "Mariana Mohr",
+    "url": "https://github.com/marianamohr"
+  },
+  "plugins": [
+    {
+      "name": "vault-skills",
+      "source": "./",
+      "description": "Claude Code skills for Obsidian vault management",
+      "version": "1.0.0"
+    }
+  ]
+}
